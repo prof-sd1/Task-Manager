@@ -44,6 +44,44 @@
                 <p>3</p>
             </article>
         </section>
+        <section id="create-task">
+            <h2>Create New Task</h2>
+            <p>Enter the details of your new task below.</p>
+            <form>
+                <fieldset>
+                    <legend>Task Details</legend>
+                    <label for="task-title">Task Title:</label>
+                    <input type="text" id="task-title" name="task-title" placeholder="Enter task title" required />
+                    <label for="task-description">Task Description:</label>
+                    <textarea id="task-description" name="task-description" rows="4" cols="50" placeholder="Enter task description"></textarea>
+                    <label for="due-date">Due Date:</label>
+                    <input type="date" id="due-date" name="due-date" required />
+                    <label for="priority">Priority:</label>
+                    <select id="priority" name="priority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                    <label for="category">Category:</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select a category</option>
+                        <option value="work">Work</option>
+                        <option value="personal">Personal</option>
+                        <option value="education">Education</option>    
+                        <option value="health">Health</option>  
+                        <option value="other">Other</option>    
+                    </select>
+                    <label for="status">Status:</label>
+                    <select id="status" name="status">
+                        <option value="pending">Pending</option>
+                        <option value="in-progress">In Progress</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                    <input type="checkbox" id="task-reminder" name="task-reminder" value="yes"/>
+                    <label for="task-reminder">Set Reminder:</label>
+                </fieldset>
+            </form>
+        </section>
     </main>
   </body>
 </html>
