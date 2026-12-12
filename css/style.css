@@ -133,3 +133,106 @@ main > section {
 .dashboard-grid article:nth-child(2) p {
     color: var(--success-color);
 }
+.dashboard-grid article:nth-child(3) p {
+    color: var(--warning-color);
+}
+
+.dashboard-grid article:nth-child(4) p {
+    color: var(--danger-color);
+}
+/* Task creation form */
+#create-task {
+    background-color: var(--surface-color);
+    padding: var(--spacing-lg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+}
+
+#create-task fieldset {
+    border: none;
+    margin-top: var(--spacing-lg);
+}
+
+#create-task legend {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: var(--spacing-md);
+}
+#create-task label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    display: block;
+    margin-bottom: var(--spacing-sm);
+}
+#create-task input[type="text"],
+#create-task input[type="date"],
+#create-task textarea,
+#create-task select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    font: inherit;
+    margin-bottom: var(--spacing-md);
+}
+#create-task input:focus-visible,
+#create-task textarea:focus-visible,
+#create-task select:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+#create-task textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+.reminder-group {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+}
+
+#create-task .reminder-group label {
+    margin-bottom: 0;
+}
+
+.reminder-group input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-color);
+}
+#create-task button[type="submit"] {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    border: none;
+    border-radius: var(--radius-sm);
+    padding: 12px 24px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+#create-task button[type="submit"]:hover {
+    background-color: var(--primary-dark);
+}
+
+#create-task button[type="submit"]:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+}
+
+.form-group {
+    min-width: 0;
+}
+@media (min-width: 768px) {
+    .form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
